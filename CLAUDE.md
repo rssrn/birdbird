@@ -140,6 +140,7 @@ src/birdbird/
     ├── config.js    # R2 bucket URL configuration (deployed version)
     ├── config.local.js # Local R2 URL override (gitignored, for development)
     ├── config-loader.js # Config loading logic
+    ├── error-reporter.js # Opt-in frontend error reporting (config errorReportUrl; off on localhost)
     └── favicon.*    # Site icons
 ```
 

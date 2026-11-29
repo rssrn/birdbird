@@ -396,6 +396,8 @@ npx serve -l 3000 src/birdbird/templates
 
 **Recommended for production:** the `r2.dev` public URL is rate-limited and not intended for production use (in practice it intermittently resets or stalls connections and throttles video bandwidth). Instead, attach a custom domain to the bucket, or serve the bucket same-origin from a Cloudflare Worker with an R2 binding and set `r2BaseUrl` to a relative path such as `'/media'` (no CORS needed). See [birdbird-website](https://github.com/rssrn/birdbird-website) (`src/worker.js`) for a working example with Range and ETag support.
 
+**Optional: frontend error reporting.** Set `errorReportUrl` in `config.js` to have the viewer POST genuine failures (data that fails to load after retries, media that will not play, uncaught script errors) as JSON `{level, errortype, url, errortext}`. It is off by default and never active on localhost, ignores browser-extension and navigation noise, and sends at most 3 reports per page. birdbird-website relays these through its Worker to a [ferrtrap](https://github.com/rssrn/ferrtrap) instance that drives a Grafana alert (see `deploy/homelab/` there).
+
 ---
 
 ## For Developers: Contributing

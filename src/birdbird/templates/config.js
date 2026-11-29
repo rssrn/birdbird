@@ -25,6 +25,11 @@ if (typeof window.BIRDBIRD_CONFIG === 'undefined') {
   // Optional: Analytics code snippet (leave empty if not using analytics)
   // Example: Umami Cloud, Google Analytics, Plausible, etc.
   // This will be injected at the end of <body>
-  analytics: ''
+  analytics: '',
+
+  // Optional: endpoint that receives frontend error reports as JSON POSTs
+  // (fields: level, errortype, url, errortext). Leave empty to disable.
+  // Example: '/ferrtrap/stamp' (relayed by a Worker; see README)
+  errorReportUrl: ''
   };
 }

@@ -21,6 +21,7 @@
     </script>
     <script src="config.js"></script>
     <script src="config-loader.js"></script>
+    <script src="error-reporter.js"></script>
     <style>
         /* Viewer-specific styles only */
         .content {
@@ -1455,6 +1456,7 @@
 
             } catch (error) {
                 console.error('Error loading batch:', error);
+                window.birdbirdReportError?.('load_batch', error.message);
                 loadingEl.style.display = 'none';
                 errorEl.textContent = `Error loading highlights: ${error.message}. Please refresh the page to try again.`;
                 errorEl.style.display = 'block';
@@ -1577,6 +1579,7 @@
 
             } catch (error) {
                 console.error('Error loading best clips data:', error);
+                window.birdbirdReportError?.('load_best_clips', error.message);
                 speciesContainer.style.display = 'none';
             }
         }
@@ -1789,6 +1792,7 @@
 
             } catch (error) {
                 console.error('Error loading audio data:', error);
+                window.birdbirdReportError?.('load_audio', error.message);
                 audioContainer.innerHTML = '<div class="no-audio-message">Error loading audio data</div>';
             }
         }
@@ -1880,6 +1884,7 @@
 
             } catch (error) {
                 console.error('Error loading video stats data:', error);
+                window.birdbirdReportError?.('load_video_stats', error.message);
                 videoStatsContainer.innerHTML = '<div class="no-audio-message">Error loading video stats data</div>';
             }
         }

@@ -83,6 +83,11 @@
     "IPCC",
     "softmax",
     "softmaxed",
-    "uncalibrated"
+    "uncalibrated",
+    "errortype",
+    "errortext",
+    "ferrtrap",
+    "homelab",
+    "teardown"
   ]
 }
