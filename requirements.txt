@@ -8,9 +8,9 @@ absl-py==2.5.1
     # via
     #   keras
     #   tensorflow
-annotated-doc==0.0.5
+annotated-doc==0.0.7
     # via typer
-anyio==4.15.1
+anyio==4.16.0
     # via httpx
 ast-serialize==0.13.1
     # via mypy
@@ -24,23 +24,23 @@ birdnet-analyzer==2.4.0
     # via birdbird (pyproject.toml)
 boolean-py==5.0
     # via license-expression
-boto3==1.43.118
+boto3==1.44.13
     # via birdbird (pyproject.toml)
-boto3-stubs[essential]==1.43.118
+boto3-stubs[essential]==1.44.13
     # via birdbird (pyproject.toml)
-botocore==1.43.118
+botocore==1.44.13
     # via
     #   boto3
     #   s3transfer
-botocore-stubs==1.43.118
+botocore-stubs==1.43.126
     # via boto3-stubs
 build==1.6.1
     # via pip-tools
-cachecontrol[filecache]==0.14.4
+cachecontrol[filecache]==0.15.0
     # via
     #   cachecontrol
     #   pip-audit
-certifi==2026.10.19
+certifi==2026.11.20
     # via
     #   httpcore
     #   httpx
@@ -49,15 +49,15 @@ certifi==2026.10.19
     #   requests
 cffi==2.1.1
     # via soundfile
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via requests
-click==8.5.0
+click==8.5.1
     # via pip-tools
-cloudpickle==3.1.2
+cloudpickle==3.1.3
     # via joblib
 contourpy==1.3.3
     # via matplotlib
-coverage[toml]==7.17.0
+coverage[toml]==7.17.5
     # via pytest-cov
 cuda-bindings==13.4.4
     # via torch
@@ -67,20 +67,20 @@ cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink
     # via torch
 cycler==0.12.1
     # via matplotlib
-cyclonedx-python-lib==11.12.0
+cyclonedx-python-lib==11.13.0
     # via pip-audit
-decorator==5.3.1
+decorator==5.3.2
     # via librosa
 defusedxml==0.7.1
     # via py-serializable
-filelock==4.2.4
+filelock==4.3.2
     # via
     #   birdbird (pyproject.toml)
     #   cachecontrol
     #   torch
 flatbuffers==25.12.19
     # via tensorflow
-fonttools==4.67.0
+fonttools==4.69.1
     # via matplotlib
 fsspec==2026.9.0
     # via torch
@@ -88,7 +88,7 @@ gast==0.7.0
     # via tensorflow
 google-pasta==0.2.0
     # via tensorflow
-grpcio==1.84.1
+grpcio==1.85.4
     # via tensorflow
 h11==0.16.0
     # via httpcore
@@ -99,7 +99,7 @@ h5py==3.14.0
     #   tensorflow
 httpcore==1.0.9
     # via httpx
-httpx==0.28.1
+httpx==0.29.0
     # via ultralytics-platform
 idna==3.20
     # via
@@ -134,13 +134,13 @@ libclang==18.1.1
     # via tensorflow
 librosa==0.11.0
     # via birdnet-analyzer
-librt==0.16.0
+librt==0.17.0
     # via mypy
 license-expression==30.4.4
     # via cyclonedx-python-lib
 llvmlite==0.50.0
     # via numba
-markdown-it-py==4.2.0
+markdown-it-py==4.3.0
     # via rich
 markupsafe==3.0.4
     # via jinja2
@@ -150,7 +150,7 @@ matplotlib==3.11.2
     #   ultralytics
 mdurl==0.1.2
     # via markdown-it-py
-ml-dtypes==0.6.0
+ml-dtypes==0.7.0
     # via
     #   keras
     #   tensorflow
@@ -158,36 +158,36 @@ mpmath==1.3.0
     # via
     #   birdbird (pyproject.toml)
     #   sympy
-msgpack==1.2.3
+msgpack==1.2.4
     # via
     #   birdbird (pyproject.toml)
     #   cachecontrol
     #   librosa
-mypy==2.4.0
+mypy==2.4.1
     # via birdbird (pyproject.toml)
-mypy-boto3-cloudformation==1.43.110
+mypy-boto3-cloudformation==1.44.7
     # via boto3-stubs
-mypy-boto3-dynamodb==1.43.116
+mypy-boto3-dynamodb==1.44.0
     # via boto3-stubs
-mypy-boto3-ec2==1.43.118
+mypy-boto3-ec2==1.44.8
     # via boto3-stubs
-mypy-boto3-lambda==1.43.118
+mypy-boto3-lambda==1.44.7
     # via boto3-stubs
-mypy-boto3-rds==1.43.116
+mypy-boto3-rds==1.44.13
     # via boto3-stubs
-mypy-boto3-s3==1.43.106
+mypy-boto3-s3==1.44.6
     # via boto3-stubs
-mypy-boto3-sqs==1.43.0
+mypy-boto3-sqs==1.44.0
     # via boto3-stubs
-mypy-extensions==1.1.0
+mypy-extensions==1.2.0
     # via mypy
 namex==0.1.0
     # via keras
-narwhals==2.27.1
+narwhals==2.29.0
     # via scikit-learn
 networkx==3.6.1
     # via torch
-numba==0.68.0
+numba==0.68.1
     # via
     #   librosa
     #   resampy
@@ -264,7 +264,7 @@ optree==0.20.0
     # via keras
 packageurl-python==0.17.6
     # via cyclonedx-python-lib
-packaging==26.3
+packaging==26.4
     # via
     #   build
     #   kagglehub
@@ -277,7 +277,7 @@ packaging==26.3
     #   pytest
     #   tensorflow
     #   wheel
-pandas==3.1.0
+pandas==3.1.1
     # via birdnet-analyzer
 pathspec==1.1.1
     # via mypy
@@ -293,9 +293,9 @@ pip-audit==2.10.1
     # via birdbird (pyproject.toml)
 pip-requirements-parser==32.0.1
     # via pip-audit
-pip-tools==7.6.2
+pip-tools==7.7.0
     # via birdbird (pyproject.toml)
-platformdirs==4.13.5
+platformdirs==4.14.9
     # via
     #   pip-audit
     #   pooch
@@ -303,9 +303,9 @@ pluggy==1.7.0
     # via
     #   pytest
     #   pytest-cov
-polars==2.0.0
+polars==2.2.0
     # via ultralytics
-polars-runtime-32==2.0.0
+polars-runtime-32==2.2.0
     # via polars
 pooch==1.9.0
     # via librosa
@@ -315,7 +315,7 @@ protobuf==7.36.2
     #   tensorflow
 psutil==7.2.2
     # via ultralytics
-py-serializable==2.1.0
+py-serializable==2.2.0
     # via cyclonedx-python-lib
 pycparser==3.12
     # via cffi
@@ -332,7 +332,7 @@ pyproject-hooks==1.3.3
     # via
     #   build
     #   pip-tools
-pytest==9.1.1
+pytest==9.2.0
     # via
     #   birdbird (pyproject.toml)
     #   pytest-cov
@@ -346,7 +346,7 @@ python-dateutil==2.9.0.post0
     #   botocore
     #   matplotlib
     #   pandas
-pyyaml==6.0.3
+pyyaml==6.0.4
     # via
     #   bandit
     #   kagglehub
@@ -369,7 +369,7 @@ rich==15.0.0
     #   keras
     #   pip-audit
     #   typer
-ruff==0.17.2
+ruff==0.17.6
     # via birdbird (pyproject.toml)
 s3transfer==0.19.3
     # via boto3
@@ -393,7 +393,7 @@ soundfile==0.14.0
     # via librosa
 soxr==1.1.0
     # via librosa
-stevedore==5.9.1
+stevedore==5.10.0
     # via bandit
 sympy==1.14.0
     # via torch
@@ -401,7 +401,7 @@ tensorflow==2.21.0
     # via birdnet-analyzer
 termcolor==3.3.0
     # via tensorflow
-threadpoolctl==3.7.0
+threadpoolctl==3.8.0
     # via scikit-learn
 tomli==2.5.0
     # via pip-audit
@@ -421,11 +421,11 @@ tqdm==4.70.1
     #   kagglehub
 triton==3.8.0
     # via torch
-typer==0.27.3
+typer==0.29.3
     # via birdbird (pyproject.toml)
 types-s3transfer==0.19.3
     # via boto3-stubs
-types-tqdm==4.70.0.20260906
+types-tqdm==4.70.0.20261122
     # via birdbird (pyproject.toml)
 typing-extensions==4.16.0
     # via
@@ -438,11 +438,11 @@ typing-extensions==4.16.0
     #   soundfile
     #   tensorflow
     #   torch
-ultralytics==8.4.184
+ultralytics==8.4.220
     # via birdbird (pyproject.toml)
-ultralytics-platform==0.1.94
+ultralytics-platform==0.1.122
     # via ultralytics
-ultralytics-thop==2.2.3
+ultralytics-thop==2.2.5
     # via ultralytics
 urllib3==2.8.0
     # via
@@ -452,7 +452,7 @@ wheel==0.48.0
     # via
     #   astunparse
     #   pip-tools
-wrapt==2.5.1
+wrapt==2.5.2
     # via tensorflow
 
 # The following packages are considered to be unsafe in a requirements file:
